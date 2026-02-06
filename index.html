@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.JPG" alt="logo UATM GASA" width="50">
+        </div>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">A propos</a>
+            <a href="#Formation">Formation</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+    <section id="accueil">
+        <div class="accueil">
+        <h1>Bienvenue à l'UATM GASA Formation</h1>
+        <p>Le générateur d'avenir</p>
+    </div>
+
+    </section>
+    
+
+    <section id="apropos">
+        <h2>A propos</h2>
+        <p>Avec 30ans d'expérience dans l'enseignement supérieur, nous sommes la plus ancienne université privée du Bénin</p>
+        <p>Crée depuis 1992 (30 ans déja), par son président, Dr Théophane AYI, l'UATM à aujourd'hui plus de 2000 étudiants <br>
+        qui sont inscrits dans les 23 filières agréées de l'université. Ceci fait d'elle la premièere université <br>
+        privée du Bénin</p>
+        <p>Ainsi l'équipe pédagogique de l'UATM s'attèle à former les meilleus ingénieuurs, entrepreneurs, comptable <br>
+        agronomes et juristes, comme le démontrent nos résultats aux examens/concours nationaux et internationaux.</p>
+
+    </section><hr>
+
+    <section id="Formation">
+        <h2>Nos Formations</h2>
+        <div class="Formation">
+            <div class="box">
+                <h2>Réseau Informatique et Télecoms</h2>
+                <img src="rit.PNG" alt="RIT">
+                <p>IP (Internet Protocol), LAN (Local <br>
+                Area Network), WAN (Wide Area Network), <br>
+                Router, Cloud Computing, Fibre Optique</p>
+            </div>
+            <div class="box">
+                <h2>Système industriels</h2>
+                <img src="si.PNG" alt="SI">
+                <p>Electronique et distribution d'énergie <br>
+                Réseaux élexctrique & infrastructures, Conception <br>
+                de circuits électronique, Automatisation industrielle, <br>
+                Informatique industrielle, Simulation numérique,...</p>
+            </div>
+            <div class="box">
+                <h2>Système Informatique et Logiciel</h2>
+                <img src="sil.PNG" alt="SIL">
+                <p>Système d'exploitation, Software, Hardware, Base de données <br>
+                Réseau, Programmation, Interface Utilisateur, Sécurité informatique, <br>
+                Système embarqué, Algorithme, Interface de Programmation (API),<br>
+                Système de Gestion du Contenu(CMS), ...</p>
+            </div>
+            <div class="box">
+                <h2>Biotechnologie</h2>
+                <img src="bio.PNG" alt="BIO">
+                <p>Sécurité sanitaire, Microbiologie alimentaire, Transformation <br>
+                agroalimentaire, Procédés industriels, Hygiène et tracabilité,<br>
+                Emballage alimentaire, Technologie des aliments, Economie agroalimentaire <br>
+                Controle qualité,...</p>
+            </div>
+        </div>
+
+    </section><hr>
+
+    <section id="Contact">
+        <h2>Contact</h2>
+        <div class="contact">
+            <div class="contactinfo">
+                <p>Tel:<a href="tel:+2290165787721">+229 01 6578 7721 (Cotonou)</a></p>
+                <p>Tel:<a href="tel:+2290195429818 ">+229 01 9542 9818 (Porto-Novo)</a></p>
+                <p>Email:<a href="mailto:info@uatm-gasa.com">info@uatm-gasa.com</a></p><br>
+                <p>Localisation:  2ème rue à gauche après le CEG Gbégamey</p>
+
+            </div>
+            <div class="contactform">
+                <form action="traitement.php" method="POST">
+                    <p>Envoyer nous un message pour vos questions.</p>
+                    <input type="text" placeholder="Nom et Prénom" id="nom" name="nom" required>
+                    <input type="email" placeholder="Votre email" id="email" name="email" required>
+                    <textarea rows="5" placeholder="Votre message" id="message" name="message" required></textarea>
+                    <button type="submit">Soumettre</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 UATM GASA Formation - Tous droits réservés</p>
+    </footer>
+</body>
+</html>

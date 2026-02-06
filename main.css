@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+
+}
+header{
+    background-color: #003366;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+header .logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+nav a{
+    color: #f8f9fa;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.accueil{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(173, 151, 126, 0.562);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+.accueil h1{
+    font-size: 50px;
+    margin: 0;
+}
+.accueil p{
+    font-size: 20px;
+    color: #050505;
+}
+section{
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    
+    
+}
+#accueil{
+    padding: 80px 20px;
+    text-align: center;
+    background-image: url("acc.JPG");
+    background-size: cover;
+    background-position: center;
+    color: #08023a;
+    width: 100%;
+}
+#apropos{
+    padding: 80px 20px;
+    text-align: center;
+    background-image: url("ecole.JPG");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    
+}
+#apropos h2{
+    font-size: 30px;
+    margin: 0px 0px 200px 0px;
+    position: relative;
+
+}
+#apropos{
+    position: relative; 
+}
+#apropos::before{
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+#apropos p{
+    font-size: 23px;
+    line-height: 1.8;
+    
+    
+}
+
+.Formation{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+   
+    
+    
+}
+
+.Formation h2{
+    margin: 10px;
+}
+.Formation .box{
+    background-color: #f8f9fa;
+    border: 1px solid #ccc;
+    width: 200px;
+    margin: 30px 0px 0px 90px;
+    text-align: center;
+    padding: 10px 0px 0px 0px;
+    border-radius: 8px;
+}
+.Formation img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.contact{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 70px;
+}
+.contactinfo, .contactform{
+    width: 40%;
+}
+.contactform input, .contactform textarea{
+    width: 90%;
+    margin: 5px;
+    padding: 10px;
+}
+.contactform button{
+    background-color: #003366;
+    color: #f8f9fa;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.contactform button:hover{
+   background-color: #0055aa; 
+}
+.contactform{
+    padding: 0px 0px 0px 70px;
+}
+.contactinfo{
+    margin: 80px 0px 0px 0px;
+    padding: 110px 0px 0px 0px;
+
+}
+#Contact{
+    height: 80vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    background-color: rgb(230, 247, 239);
+
+}
+#Contact a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 10px;
+   
+}
+#Contact a:hover{
+    text-decoration: underline;
+    color: #0055aa;
+}
+footer{
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
